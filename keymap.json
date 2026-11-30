@@ -196,6 +196,14 @@
     "bindings": {
       "shift-j": "editor::MoveLineDown",
       "shift-k": "editor::MoveLineUp",
+
+      // AI: clean up text copied from a terminal
+      "space c p": [
+        "assistant::InlineAssist",
+        {
+          "prompt": "ターミナルからコピーした文章を整形してください。余分な罫線と共通インデントを除去し、表示幅による不自然な改行を結合してください。Markdownの構造、箇条書き、ファイルパス、URL、コマンドを維持し、文章の内容は一切変更しないでください。",
+        },
+      ],
     },
   },
 
